@@ -66,10 +66,14 @@ function App() {
       <Route path='/*' element={<Pnf/>}/>
    </Routes>
    <ToastContainer
-        position="top-right"
-        autoClose={3000}
-        theme="colored"
-      />
+    position="top-right"
+    autoClose={3000}
+    theme="colored"
+    newestOnTop
+    closeOnClick
+    pauseOnHover={false}
+    pauseOnFocusLoss={false}
+/>
     </>
     </GoogleOAuthProvider>
   )
