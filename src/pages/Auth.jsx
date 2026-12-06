@@ -2,7 +2,7 @@ import React, { useState, useContext } from 'react'
 import { routeGuardContext } from '../contextAPI/GuardContext'
 import { FaEyeSlash, FaUser } from "react-icons/fa";
 import { FaEye } from "react-icons/fa";
-import { ToastContainer, toast } from 'react-toastify';
+import { toast } from 'react-toastify';
 import { Link, useNavigate } from 'react-router-dom';
 import { loginAPI, registerAPI, googleLoginAPI } from '../services/allAPI';
 
@@ -243,11 +243,7 @@ return (
         }
         </form>
       </div>
-     <ToastContainer
-position="top-right"
-autoClose={5000}
-theme="colored"
-/>
+  
     </div>
   )
 }
